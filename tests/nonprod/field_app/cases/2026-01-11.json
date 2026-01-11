@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-11",
+  "pair": "field+api",
+  "focus": "Field docs/gradle/config updates",
+  "repo": "aidchain-field",
+  "controls": [
+    "fixture parser validation",
+    "manifest append validation",
+    "runtime code exclusion check"
+  ]
+}
