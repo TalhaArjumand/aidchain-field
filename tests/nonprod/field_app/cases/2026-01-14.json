@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-14",
+  "pair": "field+api",
+  "focus": "Offline sync/data storage consistency tasks",
+  "repo": "aidchain-field",
+  "controls": [
+    "fixture parser validation",
+    "manifest append validation",
+    "runtime code exclusion check"
+  ]
+}

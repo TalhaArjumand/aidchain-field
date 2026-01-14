@@ -2,3 +2,4 @@ date,focus,case_file,note_file
 2026-01-11,"Field docs/gradle/config updates",tests/nonprod/field_app/cases/2026-01-11.json,docs/nonprod/field_app/daily/2026-01-11.md
 2026-01-12,"Field agent task screens + API sync",tests/nonprod/field_app/cases/2026-01-12.json,docs/nonprod/field_app/daily/2026-01-12.md
 2026-01-13,"Field auth/permissions/input validation updates",tests/nonprod/field_app/cases/2026-01-13.json,docs/nonprod/field_app/daily/2026-01-13.md
+2026-01-14,"Offline sync/data storage consistency tasks",tests/nonprod/field_app/cases/2026-01-14.json,docs/nonprod/field_app/daily/2026-01-14.md
