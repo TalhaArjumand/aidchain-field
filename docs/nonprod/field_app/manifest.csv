@@ -5,3 +5,4 @@ date,focus,case_file,note_file
 2026-01-14,"Offline sync/data storage consistency tasks",tests/nonprod/field_app/cases/2026-01-14.json,docs/nonprod/field_app/daily/2026-01-14.md
 2026-01-15,"Dispatch/verification async workflow integration",tests/nonprod/field_app/cases/2026-01-15.json,docs/nonprod/field_app/daily/2026-01-15.md
 2026-01-16,"Android tests + API endpoint verification",tests/nonprod/field_app/cases/2026-01-16.json,docs/nonprod/field_app/daily/2026-01-16.md
+2026-01-17,"Field app bug fixes/refactor/performance cleanup",tests/nonprod/field_app/cases/2026-01-17.json,docs/nonprod/field_app/daily/2026-01-17.md
