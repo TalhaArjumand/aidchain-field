@@ -10,3 +10,4 @@ date,focus,case_file,note_file
 2026-01-19,"Field agent task screens + API sync",tests/nonprod/field_app/cases/2026-01-19.json,docs/nonprod/field_app/daily/2026-01-19.md
 2026-01-20,"Field auth/permissions/input validation updates",tests/nonprod/field_app/cases/2026-01-20.json,docs/nonprod/field_app/daily/2026-01-20.md
 2026-01-21,"Offline sync/data storage consistency tasks",tests/nonprod/field_app/cases/2026-01-21.json,docs/nonprod/field_app/daily/2026-01-21.md
+2026-01-22,"Dispatch/verification async workflow integration",tests/nonprod/field_app/cases/2026-01-22.json,docs/nonprod/field_app/daily/2026-01-22.md
