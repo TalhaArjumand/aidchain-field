@@ -1,0 +1,11 @@
+{
+  "date": "2026-01-30",
+  "pair": "field+api",
+  "focus": "Android tests + API endpoint verification",
+  "repo": "aidchain-field",
+  "controls": [
+    "fixture parser validation",
+    "manifest append validation",
+    "runtime code exclusion check"
+  ]
+}
