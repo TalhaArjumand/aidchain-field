@@ -1,0 +1,11 @@
+{
+  "date": "2026-02-03",
+  "pair": "field+api",
+  "focus": "Field auth/permissions/input validation updates",
+  "repo": "aidchain-field",
+  "controls": [
+    "fixture parser validation",
+    "manifest append validation",
+    "runtime code exclusion check"
+  ]
+}
