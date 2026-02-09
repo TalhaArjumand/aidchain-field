@@ -1,0 +1,11 @@
+{
+  "date": "2026-02-09",
+  "pair": "field+api",
+  "focus": "Field agent task screens + API sync",
+  "repo": "aidchain-field",
+  "controls": [
+    "fixture parser validation",
+    "manifest append validation",
+    "runtime code exclusion check"
+  ]
+}

@@ -28,3 +28,4 @@ date,focus,case_file,note_file
 2026-02-06,"Android tests + API endpoint verification",tests/nonprod/field_app/cases/2026-02-06.json,docs/nonprod/field_app/daily/2026-02-06.md
 2026-02-07,"Field app bug fixes/refactor/performance cleanup",tests/nonprod/field_app/cases/2026-02-07.json,docs/nonprod/field_app/daily/2026-02-07.md
 2026-02-08,"Field docs/gradle/config updates",tests/nonprod/field_app/cases/2026-02-08.json,docs/nonprod/field_app/daily/2026-02-08.md
+2026-02-09,"Field agent task screens + API sync",tests/nonprod/field_app/cases/2026-02-09.json,docs/nonprod/field_app/daily/2026-02-09.md
