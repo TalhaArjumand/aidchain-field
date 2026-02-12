@@ -1,0 +1,11 @@
+{
+  "date": "2026-02-12",
+  "pair": "field+api",
+  "focus": "Dispatch/verification async workflow integration",
+  "repo": "aidchain-field",
+  "controls": [
+    "fixture parser validation",
+    "manifest append validation",
+    "runtime code exclusion check"
+  ]
+}
