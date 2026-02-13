@@ -32,3 +32,4 @@ date,focus,case_file,note_file
 2026-02-10,"Field auth/permissions/input validation updates",tests/nonprod/field_app/cases/2026-02-10.json,docs/nonprod/field_app/daily/2026-02-10.md
 2026-02-11,"Offline sync/data storage consistency tasks",tests/nonprod/field_app/cases/2026-02-11.json,docs/nonprod/field_app/daily/2026-02-11.md
 2026-02-12,"Dispatch/verification async workflow integration",tests/nonprod/field_app/cases/2026-02-12.json,docs/nonprod/field_app/daily/2026-02-12.md
+2026-02-13,"Android tests + API endpoint verification",tests/nonprod/field_app/cases/2026-02-13.json,docs/nonprod/field_app/daily/2026-02-13.md
